@@ -35,3 +35,27 @@ readme_template (referral r5cs55h2), LICENSE with SPDX line. Repo About
 verified before submitting. Before submit: egm-review 2 rounds + kit
 check + presubmit.sh, all PASS. Bundle with --no-discover --no-family
 --session <own session file>; parent session excluded. Submit via kit CLI.
+
+## Prompt correction (2026-11-26 ~01:30 KST, bundle blocker fix)
+
+The first bundle attempt FAILED (exit 2): the parent session
+b5a1b94c opens with an empty-text file upload, so no chain reached a
+session holding the prompt. Root cause found in cli/makefun.mjs:
+the record's prompt must be the PERSON's own words, word for word,
+and the chain must reach a session holding it (opensWithPrompt or a
+later person message, exact normalized match). The hand-off brief
+text was never typed by the person, so no chain could ever hold it.
+
+The person's actual words for this run: "만들자", typed in the main
+chat 2026-11-26T00:31:16Z (session 1de10b8f-1185-4ebf-8021-73ffc068891b),
+approving the build after the parent presented the bounty.
+prompt.txt now holds exactly that (9 bytes, byte-verified against the
+main-chat session file). --prompt-origin handed-off, --prompt-via
+"hand-off from the parent agent; the person typed this in the main chat".
+Parent chain (nearest first): b5a1b94c (side chat, depth 1),
+1de10b8f (main chat, depth 2, holds "만들자"). The main-chat session
+is 75,622,410 bytes — under the 128 MiB per-context-session cap, and
+the two parents together are under the 256 MiB total cap — so the
+bundle carries the full main-chat session (redacted by --redact).
+That is what the kit's chain rule requires; there is no smaller
+session holding the prompt.
