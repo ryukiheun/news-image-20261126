@@ -296,9 +296,9 @@ BIG = [
     },
     {
         "n": 3, "region": "N AMER", "tag": "C", "src": "AP",
-        "place": "NEW YORK", "head": "STORM BATTERS EAST COAST",
-        "deck": "RAIN, 50+ MPH GUSTS ON THE EAST COAST THU 26 NOV. "
-                "BALLOONS AT RISK.",
+        "place": "NEW YORK", "head": "PARADE POSTPONED, 1ST IN 100 YEARS",
+        "deck": "DECIDED WED 25 NOV. PARADE SAT 28 NOV. 550K+ "
+                "WITHOUT POWER THU 26 NOV.",
         "scene": "storm",
     },
 ]
@@ -308,9 +308,10 @@ MID = [
      "place": "CAIRO", "head": "CAIRO TANKER FIRE KILLS 31",
      "deck": "TANKER FIRE WED 25 NOV. 31 DEAD, 21 HURT. TOLL "
            "MAY RISE.", "scene": "cairo"},
-    {"n": 5, "region": "E ASIA", "tag": "R", "src": "REC",
-     "place": "SEOUL", "head": "ASIA SLIDES, KOSPI -6%",
-     "deck": "KOSPI -6% ON AI, TARIFF FEARS WED 25 NOV. US MIXED.",
+    {"n": 5, "region": "EUROPE", "tag": "R", "src": "REC",
+     "place": "FRANKFURT", "head": "EUROPE RALLIES, ASIA UP",
+     "deck": "STOXX +1.8%, DAX +2.1%, NIKKEI +0.86% THU 26 NOV. "
+           "US CLOSED.",
      "scene": "markets"},
     {"n": 6, "region": "AFRICA", "tag": "C", "src": "REU",
      "place": "DAMAZIN", "head": "SUDAN DRONES KILL 19",
@@ -328,10 +329,10 @@ MID = [
      "place": "DHAKA", "head": "BANGLADESH WAGE +36%",
      "deck": "WAGE TO 17,000 TAKA WED 25 NOV. WORKERS WANTED "
            "30,000.", "scene": "factory"},
-    {"n": 10, "region": "E ASIA", "tag": "R", "src": "AFP",
-     "place": "PYONGYANG", "head": "SWISS ENVOY EXPELLED",
-     "deck": "ENVOY GIVEN 48 HOURS WED 25 NOV. CAMP SANCTIONS "
-           "ROW.", "scene": "pyongyang"},
+    {"n": 10, "region": "E ASIA", "tag": "C", "src": "REU",
+     "place": "SEOUL", "head": "BOK HIKES +25BP TO 3.25%",
+     "deck": "RATE TO 3.25%, 5-2 VOTE THU 26 NOV. 2026 GROWTH 3.9%.",
+     "scene": "bok"},
     {"n": 11, "region": "OCEANIA", "tag": "R", "src": "AFP",
      "place": "CANBERRA", "head": "CANBERRA SIGNS SOLOMONS PACT",
      "deck": "SECURITY TREATY SIGNED WED 25 NOV. SEEN AS CHECK "
@@ -356,17 +357,17 @@ ALSO = [
     ("MEN WHO BROKE INTO PRINCE WILLIAM'S HOME CHARGED (AP R)", "EUROPE"),
     ("CHINA PROBES POLITBURO MEMBER CHEN JINING, 25 NOV (AP R)", "E ASIA"),
     ("PIA FLIES OWN 777S TO UK FROM 26 NOV (REU R)", "S ASIA"),
-    ("RADAR OUTAGE DELAYS FLIGHTS AT O'HARE, 24 NOV (FAA R)", "N AMER"),
+    ("BABCOCK WINS GBP8.7BN SUB DEAL, 26 NOV (REU C)", "EUROPE"),
     ("S&P PUTS NVIDIA RATING ON DOWNGRADE WATCH, 25 NOV (REU R)", "N AMER"),
     ("SEN. BOOKER DEMANDS NVIDIA ANSWERS, 25 NOV (REU R)", "N AMER"),
-    ("US ARMY DETONATES 68 BARRELS IN IOWA: 'HUGE SUCCESS' (JAB R)", "N AMER"),
-    ("HONG KONG MARKS WANG FUK FIRE ANNIV. (168 DEAD), 25 NOV (AFP R)", "E ASIA"),
+    ("IRGC: TANKERS HIT BY MINES OFF HORMUZ, 26 NOV (REU R)", "MIDEAST"),
+    ("UNICREDIT GETS FINAL NOD FOR COMMERZBANK, 26 NOV (REU C)", "EUROPE"),
     ("WORLD HIV FIGHT UNDER PRESSURE - UN, 25 NOV (AFP R)", "WORLD"),
     ("SOORYAVANSHI, 15, HITS 204 OFF 53 BALLS, 24 NOV (MYK C)", "S ASIA"),
     ("GUKESH DRAWS GAME 1 VS SINDAROV, 24 NOV (MYK C)", "EUROPE"),
-    ("EAST BENGAL BEAT AL HUSSEIN 1-0, 25 NOV (MYK R)", "S ASIA"),
+    ("PLZEN STUN BENFICA 4-0, 26 NOV (SPR R)", "EUROPE"),
     ("SENEGAL AFCON TITLE RESTORED BY CAS, 25 NOV (MYK R)", "AFRICA"),
-    ("BEN STOKES ENTERS IPL 2027 AUCTION, 25 NOV (MYK R)", "S ASIA"),
+    ("UK NET MIGRATION 77,000, LOWEST EX-COVID SINCE 1997, 26 NOV (REU C)", "EUROPE"),
     ("IPL 2027 AUCTION: 1,220 PLAYERS IN (NDTV R)", "S ASIA"),
     ("FLIPKART CEO TO STEP DOWN IN DEC (NDTV R)", "S ASIA"),
     ("HOUTHI DRONE HITS RIYADH TOWER, 11 HURT, 25 NOV (REU R)", "MIDEAST"),
@@ -381,6 +382,8 @@ TIMELINE = [
     ("25 NOV 23:14", "CAIRO TOLL 31"),
     ("26 NOV", "THANKSGIVING STORM HITS EAST COAST"),
     ("26 NOV", "PIA FLIES OWN 777S TO UK"),
+    ("26 NOV", "EUROPE CLOSES +1.8%, DAX +2.1%"),
+    ("26 NOV", "PLZEN STUN BENFICA 4-0"),
 ]
 
 DATE_LEFT_OUT = ["COP31 COLLAPSE 22 NOV",
@@ -388,14 +391,15 @@ DATE_LEFT_OUT = ["COP31 COLLAPSE 22 NOV",
                    "HUAWEI VERDICT 24 NOV", "ZSCALER DEAL 23 NOV",
                    "CODE RED 24 NOV", "GIULIANI MEDAL 24 NOV",
                    "GUKESH GAME 2 25 NOV, UNVERIFIED"]
-DATE_NOT_YET = ["EUROPA LEAGUE 26 NOV EVE",
-                "GUINEA-BISSAU LEADER 27 NOV",
+DATE_NOT_YET = ["EUROPA 21:00 CET FINALS",
+                "NFL NO FINAL SCORE",
+                "BISSAU LEADER 27 NOV",
                 "INDIA-NZ TEST 27 NOV"]
 
 SRC_LEGEND_1 = ("AFP=FRANCE-PRESSE  AP=ASSOC. PRESS  REU=REUTERS  "
                 "MT=MANILA TIMES  NDTV=NDTV")
 SRC_LEGEND_2 = ("CTZ=THE CITIZEN  REC=TWO MARKET RECAPS  MYK=MYKHEL  "
-                "FAA=US FAA  JAB=JABULANI RADIO")
+                "SPR=SPORTRADAR")
 TAG_LEGEND = ("C=CONFIRMED (2+ WIRES)  O=OFFICIAL (COURT/GOVT RECORD)  "
               "R=REPORTED (1 SOURCE)  -  LEAD SOURCE: CENSUS STUDIO, "
               "YOUTUBE")
@@ -469,10 +473,14 @@ def scene_storm(cv, x, y, w, h):
         rx = x + 24 + i * 32
         cv.line(rx, y + 52, rx - 8, y + 74, (191, 217, 232))
         cv.line(rx, y + 76, rx - 8, y + 94, (191, 217, 232))
-    cv.circle(x + w - 52, y + h - 34, 20, (200, 40, 40))
+    # parade postponed: gold banner + balloon grounded on the ground line
+    cv.rect(x, y, w, 14, GOLD)
+    cv.text_c(x + w // 2, y + 3, "PARADE TO SAT 08:30 ET", 1, RED)
+    cv.rect(x + w - 96, y + h - 4, 88, 2, INK)
+    cv.circle(x + w - 52, y + h - 24, 16, (200, 40, 40))
     cv.rect(x + w - 58, y + h - 12, 12, 8, (120, 90, 40))
-    cv.line(x + w - 66, y + h - 34, x + w - 58, y + h - 12, INK)
-    cv.line(x + w - 38, y + h - 34, x + w - 46, y + h - 12, INK)
+    cv.line(x + w - 66, y + h - 24, x + w - 58, y + h - 12, INK)
+    cv.line(x + w - 38, y + h - 24, x + w - 46, y + h - 12, INK)
 
 
 def scene_cairo(cv, x, y, w, h):
@@ -501,15 +509,15 @@ def scene_markets(cv, x, y, w, h):
     cv.rect(x + 1, y + 1, w - 2, h - 2, CARD)
     cv.line(x + 12, y + 8, x + 12, y + h - 10, INK)
     cv.line(x + 12, y + h - 10, x + w - 8, y + h - 10, INK)
-    pts = [(x + 30, y + 12), (x + 48, y + 14), (x + 80, y + 10),
-           (x + 112, y + 22), (x + 144, y + 30), (x + 176, y + h - 14)]
+    pts = [(x + 30, y + h - 14), (x + 48, y + h - 16), (x + 80, y + 26),
+           (x + 112, y + 20), (x + 144, y + 12), (x + 176, y + 10)]
     for a, b in zip(pts, pts[1:]):
-        cv.line(a[0], a[1], b[0], b[1], RED)
-        cv.line(a[0], a[1] + 1, b[0], b[1] + 1, RED)
+        cv.line(a[0], a[1], b[0], b[1], LEAF)
+        cv.line(a[0], a[1] + 1, b[0], b[1] + 1, LEAF)
     for px, py in pts:
-        cv.circle(px, py, 2, RED)
-    cv.poly([(x + w - 22, y + h - 26), (x + w - 10, y + h - 26),
-             (x + w - 16, y + h - 12)], RED)
+        cv.circle(px, py, 2, LEAF)
+    cv.poly([(x + w - 26, y + 18), (x + w - 10, y + 18),
+             (x + w - 18, y + 6)], LEAF)
 
 
 def scene_sudan(cv, x, y, w, h):
@@ -571,6 +579,22 @@ def scene_factory(cv, x, y, w, h):
         cv.circle(cx, cy, 4, INK, fill=False)
 
 
+def scene_bok(cv, x, y, w, h):
+    # Bank of Korea hike: bank pediment + columns, rising arrow, "%"
+    cv.rect(x, y, w, h, (210, 220, 235))
+    cv.poly([(x + 12, y + 14), (x + 76, y + 14), (x + 44, y + 4)],
+            (150, 40, 40))
+    cv.rect(x + 12, y + 14, 64, 3, (120, 105, 70))
+    for cx in (x + 18, x + 34, x + 50, x + 64):
+        cv.rect(cx, y + 17, 6, 14, (240, 235, 220))
+    cv.rect(x + 12, y + 31, 64, 4, (120, 105, 70))
+    cv.line(x + 96, y + 30, x + 158, y + 10, LEAF)
+    cv.line(x + 96, y + 31, x + 158, y + 11, LEAF)
+    cv.poly([(x + 158, y + 10), (x + 150, y + 18), (x + 147, y + 8)],
+            LEAF)
+    cv.text(x + 166, y + 6, "%", 2, RED)
+
+
 def scene_pyongyang(cv, x, y, w, h):
     cv.rect(x, y, w, h, (210, 220, 235))
     cv.vline(x + 30, y + 6, h - 14, INK)
@@ -630,7 +654,7 @@ SCENES = {
     "coup": scene_coup, "tariffs": scene_tariffs, "storm": scene_storm,
     "cairo": scene_cairo, "markets": scene_markets, "sudan": scene_sudan,
     "gaza": scene_gaza, "court": scene_court, "factory": scene_factory,
-    "pyongyang": scene_pyongyang, "pact": scene_pact,
+    "pyongyang": scene_pyongyang, "bok": scene_bok, "pact": scene_pact,
     "canary": scene_canary, "chip": scene_chip,
 }
 
@@ -646,12 +670,12 @@ PINS = [
     (7, 37.5, 34.0, "GAZA", 10, -10),
     (8, 18.4, -33.9, "CAPE TOWN", -64, 0),
     (9, 90.4, 23.8, "DHAKA", 10, -10),
-    (10, 125.8, 39.0, "PYONGYANG", 10, -10),
+    (10, 127.0, 37.5, "SEOUL", 10, -10),
     (11, 149.1, -35.3, "CANBERRA", -58, 0),
     (12, -18.5, 30.5, "EL HIERRO", -66, -12),
     (15, -75.5, 10.4, "CARTAGENA", 10, -10),
     (17, 101.7, 3.1, "KUALA LUMPUR", 10, 8),
-    (26, 114.2, 22.3, "HONG KONG", 10, 8),
+    (30, 13.4, 49.75, "PLZEN", 10, -10),
     (28, 53.5, 22.0, "DOHA", 10, 8),
     (35, 46.7, 24.6, "RIYADH", 10, -16),
 ]
@@ -788,7 +812,7 @@ def check_layout():
         assert len(line) <= 81, "also %d too long: %r" % (14 + i, line)
         assert text_w(line, 1) <= 488, "also %d too wide" % (14 + i)
     for (t, label) in TIMELINE:
-        assert text_w(t, 1) + 6 + text_w(label, 1) <= 336, "timeline %r" % label
+        assert text_w(t, 1) + 6 + text_w(label, 1) <= 250, "timeline %r" % label
     left, right = date_check_lines()
     assert len(wrap(left, 100)) <= 2, wrap(left, 100)
     assert len(wrap(right, 100)) <= 1, wrap(right, 100)
@@ -925,9 +949,9 @@ def draw():
     cv.text(MX, 132, "UTC: WHEN STORIES BROKE", 1, RED)
     cv.rect(MX, 141, CW, 1, RULE)
     for i, (t, label) in enumerate(TIMELINE):
-        col = i % 3
-        row = i // 3
-        ex = MX + col * 336
+        col = i % 4
+        row = i // 4
+        ex = MX + col * 250
         ey = 144 + row * 12
         cv.text(ex, ey, t, 1, RED)
         cv.text(ex + text_w(t, 1) + 6, ey, label, 1, INK)

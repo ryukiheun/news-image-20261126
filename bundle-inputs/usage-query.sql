@@ -1,14 +1,11 @@
--- Usage rows for the news-image-20261126 build session and its
--- review sessions. The query is the one bundle --help prints
--- (step 1), with the model joined in. Run it with the muse.db tool
--- AFTER the sessions have ended: Muse writes a message's usage row
--- when the message is delivered, and a session's row appears only
--- once the session ends.
--- Build session id: 2caeaf7f-87e5-404a-9f25-c7ccb87d2eef
--- Review sessions (round 1): design f931e48a-066b-4149-8b59-8ed01d9916d8,
--- comprehension 22addb86-1a81-42c9-a66d-b36f0da7e57f,
--- structural 53c84dd6-33a7-4477-bb97-20714944fbab.
--- Review sessions (round 2): design 0f49db20-4894-4ac0-8cca-6a9ab5d50666,
--- comprehension a80c8d6a-91fd-4b28-80a2-4ac8fa39b89d,
--- structural b4c19f5b-a438-4f69-8dd0-c30e3af85558.
-SELECT u.agent_id AS agent_id, u.message_id AS message_id, u.created_at AS created_at, u.input_tokens AS input_tokens, u.output_tokens AS output_tokens, a.model AS model FROM agent.agent_message_token_usage u JOIN agent.agents a ON a.agent_id = u.agent_id WHERE u.agent_id IN ('2caeaf7f-87e5-404a-9f25-c7ccb87d2eef', 'f931e48a-066b-4149-8b59-8ed01d9916d8', '22addb86-1a81-42c9-a66d-b36f0da7e57f', '53c84dd6-33a7-4477-bb97-20714944fbab', '0f49db20-4894-4ac0-8cca-6a9ab5d50666', 'a80c8d6a-91fd-4b28-80a2-4ac8fa39b89d', 'b4c19f5b-a438-4f69-8dd0-c30e3af85558') ORDER BY u.created_at DESC LIMIT 500
+-- Usage rows for the news-image-20261126 v2 refresh sessions.
+-- The query is the one bundle --help prints (step 1), with the
+-- model joined in. Run it with the muse.db tool AFTER the sessions
+-- have ended: Muse writes a message's usage row when the message is
+-- delivered, and a session's row appears only once the session ends.
+-- Research session id: 5782594f-a237-4e2a-9dca-ce5ac568279b
+-- Build session id: e24b0195-fd6f-492a-a986-5da703e58ae8
+-- Review session id (egm-review, changed cards only): ea2ed1af-3a64-4b00-b7dc-a2f9140e5c3f
+-- Fix session id (blocked by execution-risk check, verified fix
+-- locations only; parent applied the 6 edits): 1370723e-1368-4f8e-b1f0-8bf45d5ea844
+SELECT u.agent_id AS agent_id, u.message_id AS message_id, u.created_at AS created_at, u.input_tokens AS input_tokens, u.output_tokens AS output_tokens, a.model AS model FROM agent.agent_message_token_usage u JOIN agent.agents a ON a.agent_id = u.agent_id WHERE u.agent_id IN ('5782594f-a237-4e2a-9dca-ce5ac568279b', 'e24b0195-fd6f-492a-a986-5da703e58ae8', 'ea2ed1af-3a64-4b00-b7dc-a2f9140e5c3f', '1370723e-1368-4f8e-b1f0-8bf45d5ea844') ORDER BY u.created_at DESC LIMIT 500
